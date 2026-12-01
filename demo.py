@@ -61,14 +61,21 @@ def main() -> None:
     print(found_book.name)
 
     # Search by category using the category index.
-    print("\nПоиск по категории 'РОМАН':")
-    books = catalog.find_by_category("РОМАН")
+    print("\nПоиск по категории:")
+    category = input("\nВведите название категории: ").strip()
+    books = catalog.find_by_category(category)
 
     if not books:
         print("Книги данной категории отсутствуют")
     else:
         for book in books:
             print(book.name)
+
+    # Inputs number of books by their category
+    print("\n=== КОЛИЧЕСТВО КНИГ В КАТЕГОРИИ ===")
+    category = input("Введите название категории: ").strip()
+    count = catalog.count_by_category(category)
+    print(f"Количество книг в категории «{category}»: {count}")
 
     # Search by a case-insensitive name substring.
     print("\nПоиск по названию 'война':")

@@ -1,0 +1,15 @@
+{
+    "format_version": 2,
+    "catalog": {
+        "books": [
+            {
+                "item_id": "item-7319",
+                "name": "War and Peace",
+                "category": "Novel",
+                "year": 1869,
+                "author": "Leo Tolstoy",
+                "pages": 1225
+            }
+        ]
+    }
+}

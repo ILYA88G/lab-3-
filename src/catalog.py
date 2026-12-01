@@ -73,6 +73,10 @@ class Catalog:
 
         return [self._items[item_id] for item_id in book_ids]
 
+    def count_by_category(self, category: str) -> int:
+        """Return the number of books in the specified category."""
+        return len(self.find_by_category(category))
+
     def find_by_name(self, query: str) -> list[Book]:
         """Find books by a case-insensitive name substring."""
         if not isinstance(query, str):
